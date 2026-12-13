@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Text Editor</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css"
+        integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+</head>
+
+<body>
+    <section>
+        <h1>TEXT EDITOR</h1>
+        <div class="button-container">
+            <button onclick="editoroption1()" title="Bold Text">Bold</button>
+            <button onclick="editoroption2()" title="Italic Text">Italic</button>
+            <button onclick="editoroption3()" title="Left Align"><i class="fas fa-align-left"></i></button>
+            <button onclick="editoroption4()" title="Center Align"><i class="fas fa-align-center"></i></button>
+            <button onclick="editoroption5()" title="Right Align"><i class="fas fa-align-right"></i></button>
+            <button onclick="editoroption6()" title="Upper Case Text">Upper case</button>
+            <button onclick="editoroption7()" title="Lower Case Text">Lower case</button>
+            <button onclick="editoroption8()" title="Capitalize Text"> Capitalize</button>
+            <button onclick="editoroption9()" title="Clear Text">Clear</button>
+        </div>
+        <textarea name="" id="textarea" placeholder="Your text here...." rows="15"></textarea>
+    </section>
+    <script src="script.js"></script>
+</body>
+
+</html>

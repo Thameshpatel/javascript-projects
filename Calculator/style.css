@@ -1,0 +1,40 @@
+body{
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #c1c0c0;
+
+}
+
+input{
+    width: 210px;
+    height: 45px;
+    border: none;
+    border-left: 1px solid #fff;
+    border-top: 1px solid #fff;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    box-shadow: inset -4px -4px 6px #fff;
+    background: #dededebd;
+    outline: none;
+}
+
+button{
+    height: 50px;
+    width: 50px;
+    border: 1px solid #fff;
+    margin-bottom: 5px;
+    border-radius: 8px;
+    font-weight: 700;
+    font-size: 20px;
+     box-shadow:  0px 4px  20px #bfbdbded;
+     background: #fff;
+     outline: none;
+}
+
+#Clear{
+    width:55px;
+    color: #fff;
+    background: #f10707;
+    box-shadow: none;
+    border: none;
+}
